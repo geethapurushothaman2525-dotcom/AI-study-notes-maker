@@ -1,2 +1,2 @@
-# AI-study-notes-maker
-CS-B-G01
+AI Study Notes Maker 
+CS-B-G01 
